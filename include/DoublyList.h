@@ -15,6 +15,7 @@ class DoublyList {
         void pop_front() { data_.pop_front(); }
         bool empty() const { return data_.empty(); }
         size_t size() const { return data_.size(); }
+        void clear() { data_.clear(); }
 
         class Iterator {
             public:
